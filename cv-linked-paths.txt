@@ -1,0 +1,18 @@
+# Files that CVs already sent to programs and professors link to.
+# The "Deploy site" workflow refuses to deploy if any of these is missing,
+# so they can never be renamed or removed by accident.
+# When a new CV links to a new file, add a line. Never delete a line.
+
+# Linked from the submitted CVs (MIT-WHOI, Northeastern, NYU) and earlier outreach CVs
+index.html
+assets/papers/Naeem_Feature-Matching-for-Ocean-Robotics_OCEANS2026.pdf
+assets/papers/Naeem_Reads-Right-Judges-Wrong_CoRL2026-UncertainWM.pdf
+assets/papers/Naeem_Pixels-Without-Geometry_CoRL2026-WM.pdf
+assets/papers/Naeem_Pixels-Without-Geometry_CoRL2026-WM_poster.pdf
+assets/masters-project-slides.pdf
+assets/cam-lidar-calibration.mp4
+assets/quasi-dynamic-mapping-slides.pdf
+
+# Linked from the site itself and likely shared by email
+assets/Hamza_Naeem_CV.pdf
+assets/cam-lidar-calibration-slides.pdf
