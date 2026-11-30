@@ -16,3 +16,8 @@ assets/quasi-dynamic-mapping-slides.pdf
 # Linked from the site itself and likely shared by email
 assets/Hamza_Naeem_CV.pdf
 assets/cam-lidar-calibration-slides.pdf
+
+# SPAIS / vla-failure-probe episode videos (published Dec 1)
+assets/vla-failure-probe/episode-A-batteries-in-food-bowl.mp4
+assets/vla-failure-probe/episode-B-stop-while-holding-battery.mp4
+assets/vla-failure-probe/episode-C-libero-stop-before-grasp.mp4
