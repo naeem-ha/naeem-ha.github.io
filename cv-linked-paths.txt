@@ -21,3 +21,8 @@ assets/cam-lidar-calibration-slides.pdf
 assets/vla-failure-probe/episode-A-batteries-in-food-bowl.mp4
 assets/vla-failure-probe/episode-B-stop-while-holding-battery.mp4
 assets/vla-failure-probe/episode-C-libero-stop-before-grasp.mp4
+
+# SPAIS / vla-failure-probe write-ups (published Dec 1; linked from the Berkeley publications list)
+assets/vla-failure-probe/writeup-A-batteries-in-food-bowl.pdf
+assets/vla-failure-probe/writeup-B-stop-while-holding-battery.pdf
+assets/vla-failure-probe/writeup-C-libero-stop-before-grasp.pdf
