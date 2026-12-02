@@ -12,6 +12,8 @@ assets/papers/Naeem_Pixels-Without-Geometry_CoRL2026-WM_poster.pdf
 assets/masters-project-slides.pdf
 assets/cam-lidar-calibration.mp4
 assets/quasi-dynamic-mapping-slides.pdf
+# Skerki Bank mosaic, linked from the Stanford CV (replaced with the full 267-image SIFT mosaic on Dec 2; same URL)
+assets/img/skerki-mosaic.jpg
 
 # Linked from the site itself and likely shared by email
 assets/Hamza_Naeem_CV.pdf
