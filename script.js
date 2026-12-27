@@ -59,8 +59,8 @@
   /* ===================== Clock ===================== */
   var clock = document.getElementById("clock");
   function tick() {
-    var opts = { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "America/New_York" };
-    clock.textContent = new Date().toLocaleTimeString("en-US", opts) + " EST";
+    var opts = { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Karachi" };
+    clock.textContent = new Date().toLocaleTimeString("en-US", opts) + " PKT";
   }
   if (clock) { tick(); setInterval(tick, 30000); }
 
